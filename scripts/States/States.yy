@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"States",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"States",
+  "parent":{
+    "name":"Structures",
+    "path":"folders/Scripts/Structures.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

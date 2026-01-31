@@ -1,0 +1,3 @@
+if (!fading) {
+	fading = true
+}

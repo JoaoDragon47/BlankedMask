@@ -1,0 +1,1 @@
+global.ds_grid_depth = ds_grid_create(2, 0)

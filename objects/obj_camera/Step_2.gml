@@ -1,0 +1,1 @@
+camera_set_view_size(cam, cam_width, cam_height)

@@ -1,0 +1,46 @@
+#macro COLOUR_DEFAULT c_white
+#macro COLOUR_RESOURCE make_colour_hsv(80, 200, 170)
+#macro COLOUR_ENTITY make_colour_hsv(0, 200, 170)
+#macro COLOUR_ITEM make_colour_hsv(160, 200, 170)
+
+#macro COLOUR_GEM_RECTANGLE make_colour_hsv(0, 215, 180)
+#macro COLOUR_GEM_LOSANGLE make_colour_hsv(55, 215, 180)
+#macro COLOUR_GEM_TRIANGLE make_colour_hsv(70, 215, 180)
+#macro COLOUR_GEM_CIRCLE make_colour_hsv(170, 215, 180)
+
+#macro GEM_RECTANGLE 0
+#macro GEM_LOSANGLE 1
+#macro GEM_TRIANGLE 2
+#macro GEM_CIRCLE 3
+
+#macro VIEW_WIDTH 1280
+#macro VIEW_HEIGHT 720
+#macro VIEW_SCALE 2
+
+#macro AUDIO_PRIORITY_EFFECTS 5
+#macro AUDIO_PRIORITY_MUSIC 1
+
+#macro IDLE 0
+#macro WALK 1
+#macro CATCHING 2
+
+#macro MONSTER_IDLE 0
+#macro MONSTER_ARM_SPAWN 1
+#macro MONSTER_ARM_IDLE 2
+#macro MONSTER_KILL_PLAYER 3
+
+#macro SPRITE_BASE 0
+#macro SPRITE_PUTTING_MASK_ON 1
+#macro SPRITE_PUTTING_MASK_OFF 2
+#macro SPRITE_MASK_ON 3
+#macro SPRITE_SANITY_DEATH 4
+#macro SPRITE_MONSTER_DEATH 5
+
+#macro MODE_MASK_OFF 0
+#macro MODE_MASK_ON 1
+
+#macro TYPE_DEATH_SANITY 0
+#macro TYPE_DEATH_MONSTER 1
+
+#macro KEYBOARD_TYPE 0
+#macro MOUSE_TYPE 1
